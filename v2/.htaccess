@@ -1,0 +1,9 @@
+# vale com o site na raiz do domínio; em subpasta, ajuste o caminho do 404
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  # setifempty: o admin já manda os dele (mais rígidos) e não posso afrouxar nem duplicar
+  Header setifempty X-Content-Type-Options "nosniff"
+  Header setifempty X-Frame-Options "SAMEORIGIN"
+  Header setifempty Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

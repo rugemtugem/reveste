@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Materiais de origem (pesados ou internos): ficam fora do repositório público
+*.pptx
+*.pdf
+# menos os PDFs da marca: o site tem link de download para cada um
+!v2/assets/marca/*.pdf
+v2/reveste_brand_identity_refined.png
+
+# Painéis originais em alta (~22 MB): fonte das imagens do site, fora do repo
+originais/
+
+# Admin de curadoria: senhas, histórico, log e travas ficam só no servidor
+.secrets/
+storage/historico/
+storage/auditoria.log
+storage/tentativas-login.json
+storage/.trava
+storage/*.tmp-*
+v2/data/*.tmp-*
+storage/curadoria.json
